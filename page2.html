@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Page2</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="main-container">
+            <div class="middle-grid">
+                <div class="left-grid">
+                    <div>
+                        <div class="header" id="block-1">
+                            <div class="box-x" id="block-x">XBOX</div>
+                            <div>
+                                <p>Header Content (Block 1)</p>
+                                SometextSomeTextSomeTextSomeTextSomeTextSomeText
+                            </div>
+                        </div>
+                        
+                        <div class="content-grid">
+                            <div class="left-side-page" id="block-3">
+                                <div>Left Side Content (Block 3). This text will become italic.</div>
+                                <ol>
+                                    <li><a href="index.html">HomePage</a></li>
+                                    <li><a href="page2.html">Page2</a></li>
+                                    <li><a href="page3.html">Page3</a></li>
+                                    <li><a href="page4.html">Page4</a></li>
+                                </ol>
+                            </div>
+                            
+                            <div class="text-grid">
+                                <div class="header-of-text" id="block-4">
+                                    <div>Header of Text (Block 4)</div>
+                                    <p>header-of-text</p>
+                                </div>
+                                
+                                <div class="main-text" id="block-5">
+                                    <h3>Control Panel (Block 5)</h3>
+                                    
+                                    <div class="control-group">
+                                        <button onclick="swapXY()">Swap X and Y</button>
+                                    </div>
+                                    <hr>
+
+                                    <div class="control-group">
+                                        <h4>Calculate Rectangle Area</h4>
+                                        <input type="number" id="rect-width" placeholder="Width" style="width: 80px;">
+                                        <input type="number" id="rect-height" placeholder="Height" style="width: 80px;">
+                                        <button onclick="calculateArea()">Calculate</button>
+                                        <div id="area-result"></div>
+                                    </div>
+                                    <hr>
+
+                                    <div class="control-group" id="numbers-form-container">
+                                        <h4>Find Min Value (10 numbers)</h4>
+                                        <div id="number-inputs" style="display: flex; flex-wrap: wrap; gap: 5px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                            <input type="number" class="num-input" style="width: 50px;">
+                                        </div>
+                                        <br>
+                                        <button onclick="processMinNumbers()">Find Min</button>
+                                    </div>
+                                    <hr>
+
+                                    <div class="control-group">
+                                        <label>
+                                            <input type="checkbox" id="italic-check"> Enable italic for block 3 on Keypress
+                                        </label>
+                                    </div>
+
+                                    <div id="css-editor-container" style="display:none; border: 1px solid #333; padding: 10px; margin-top: 10px; background: rgba(255,255,255,0.8);">
+                                        <h4>Add CSS Rule</h4>
+                                        <input type="text" id="css-selector" placeholder="Selector (e.g. #block-3)">
+                                        <input type="text" id="css-property" placeholder="Property (e.g. color)">
+                                        <input type="text" id="css-value" placeholder="Value (e.g. red)">
+                                        <button onclick="saveCSSRule()">Save CSS Rule</button>
+                                        <button onclick="document.getElementById('css-editor-container').style.display='none'">Close</button>
+                                    </div>
+
+                                    <div>
+                                        <p>Existing Content...</p>
+                                        SometextSomeTextSomeTextSomeTextSomeTextSomeText
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="right-side-page" id="block-2">
+                    <p>Right Side Page (Block 2)</p>
+                    <div id="active-css-rules">
+                        </div>
+                    <p>SometextSomeTextSomeTextSomeTextSomeTextSomeText</p>
+                </div>
+            </div>
+            
+            <div class="fotter" id="block-6">
+                <div class="box-y" id="block-y" title="Double click to edit CSS (Long press on mobile)">YBOX</div>
+                <div>
+                    <p>Footer Content (Block 6)</p>
+                    SometextSomeTextSomeTextSomeTextSomeTextSomeText
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
